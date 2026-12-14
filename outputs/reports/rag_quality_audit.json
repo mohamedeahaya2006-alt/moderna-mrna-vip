@@ -1,0 +1,232 @@
+[
+  {
+    "section": "Document Header",
+    "question": "What are the ultra-low temperature storage requirements for mRNA formulations?",
+    "latency_seconds": 0.15065779999713413,
+    "results": [
+      {
+        "text": ".\nLoad this document's text into your chunking and embedding pipeline exactly as you would any other source document. Its four sections are designed to give your retriever a variety of realistic query types to handle: storage conditions, dosing bands, contraindications, and reporting rules.\n\n Section 1: Storage and Handling Requirements\n1.1 Ultra-Low Temperature Storage\nUnopened mRNA lipid nanoparticle formulations are stored at ultra-low temperature, typically between -25C and -15C for extended shelf life, or between -80C and -60C for maximum shelf-life formulations. Product removed from ultra-low storage and placed under refrigeration (2C to 8C) is generally considered stable for up to 30 days, after which it must be discarded if unused. Once a vial is punctured, its contents must be used within the manufacturer-specified in-use window, typically 6 to 12 hours when stored at room temperature.",
+        "metadata": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_id": "mrna_safety_guidelines.txt:1:47612554951fb616",
+          "token_count": 200,
+          "chunk_index": 1,
+          "section_name": "Document Header",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_version": "minilm256-v2"
+        },
+        "distance": 0.3179413080215454
+      },
+      {
+        "text": "must be discarded if unused. Once a vial is punctured, its contents must be used within the manufacturer-specified in-use window, typically 6 to 12 hours when stored at room temperature.\n1.2 Refrigerated Storage\nRefrigerated storage (2C to 8C) is acceptable for short-term use immediately prior to administration. Product must never be refrozen once thawed. Vials should be kept upright and protected from light at all times, as mRNA formulations are photosensitive and repeated freeze-thaw cycles degrade the lipid nanoparticle structure.\n1.3 Transport Conditions\nDuring transport, validated cold-chain shipping containers with continuous temperature logging are required. Any excursion above -15C for formulations requiring ultra-low storage must be documented and reviewed before the affected batch is approved for patient use. Deviations lasting longer than 1 hour require the batch to be quarantined pending quality review.\n1.4 Visual Inspection Prior",
+        "metadata": {
+          "chunk_index": 2,
+          "chunk_version": "minilm256-v2",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "token_count": 200,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_id": "mrna_safety_guidelines.txt:2:60efbe846cb47d41",
+          "section_name": "Section 1:"
+        },
+        "distance": 0.33857715129852295
+      },
+      {
+        "text": "be documented and reviewed before the affected batch is approved for patient use. Deviations lasting longer than 1 hour require the batch to be quarantined pending quality review.\n1.4 Visual Inspection Prior to Use\nPrior to administration, vials must be visually inspected for particulate matter or discoloration. Product exhibiting visible particulates, cloudiness inconsistent with the expected formulation appearance, or any container damage must not be administered and should be reported through the standard product-quality complaint process.\nSection 2: Dosing Guidance by Age Band\n2.1 General Dosing Principles\nDose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms. Doses above 100 micrograms are considered high-reactogenicity doses and require secondary",
+        "metadata": {
+          "chunk_index": 3,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_id": "mrna_safety_guidelines.txt:3:b015dc36d2bbb48b",
+          "token_count": 200,
+          "section_name": "Section 1:",
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_version": "minilm256-v2"
+        },
+        "distance": 0.486481249332428
+      }
+    ]
+  },
+  {
+    "section": "Document Header",
+    "question": "How long can an mRNA product remain refrigerated after removal from ultra-low storage?",
+    "latency_seconds": 0.025892600002407562,
+    "results": [
+      {
+        "text": ".\nLoad this document's text into your chunking and embedding pipeline exactly as you would any other source document. Its four sections are designed to give your retriever a variety of realistic query types to handle: storage conditions, dosing bands, contraindications, and reporting rules.\n\n Section 1: Storage and Handling Requirements\n1.1 Ultra-Low Temperature Storage\nUnopened mRNA lipid nanoparticle formulations are stored at ultra-low temperature, typically between -25C and -15C for extended shelf life, or between -80C and -60C for maximum shelf-life formulations. Product removed from ultra-low storage and placed under refrigeration (2C to 8C) is generally considered stable for up to 30 days, after which it must be discarded if unused. Once a vial is punctured, its contents must be used within the manufacturer-specified in-use window, typically 6 to 12 hours when stored at room temperature.",
+        "metadata": {
+          "chunk_index": 1,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "section_name": "Document Header",
+          "chunk_id": "mrna_safety_guidelines.txt:1:47612554951fb616",
+          "token_count": 200,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_version": "minilm256-v2"
+        },
+        "distance": 0.251653790473938
+      },
+      {
+        "text": "must be discarded if unused. Once a vial is punctured, its contents must be used within the manufacturer-specified in-use window, typically 6 to 12 hours when stored at room temperature.\n1.2 Refrigerated Storage\nRefrigerated storage (2C to 8C) is acceptable for short-term use immediately prior to administration. Product must never be refrozen once thawed. Vials should be kept upright and protected from light at all times, as mRNA formulations are photosensitive and repeated freeze-thaw cycles degrade the lipid nanoparticle structure.\n1.3 Transport Conditions\nDuring transport, validated cold-chain shipping containers with continuous temperature logging are required. Any excursion above -15C for formulations requiring ultra-low storage must be documented and reviewed before the affected batch is approved for patient use. Deviations lasting longer than 1 hour require the batch to be quarantined pending quality review.\n1.4 Visual Inspection Prior",
+        "metadata": {
+          "token_count": 200,
+          "chunk_index": 2,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_id": "mrna_safety_guidelines.txt:2:60efbe846cb47d41",
+          "chunk_version": "minilm256-v2",
+          "section_name": "Section 1:",
+          "embedding_model": "all-MiniLM-L6-v2"
+        },
+        "distance": 0.3105243444442749
+      },
+      {
+        "text": "MODERNA\nmRNA Therapeutic Products\nClinical Safety, Storage & Dosing Reference Guide\nReference Document — RAG Knowledge Base Source\n\nCompany Context\tModerna — mRNA Therapeutics\nDocument Version\t1.0\nUsed By\tmRNA-VIP Project — Week 3 (RAG) and Week 4 (LLM Report Generation)\nFormat\tPlain-text source: mrna_safety_guidelines.txt\nCase study reference referencing Moderna's public mRNA work.\n\n Note to Students\nHOW TO USE THIS DOCUMENT\nThis reference guide was written for the mRNA-VIP course project to give your Week 3 retrieval-augmented generation (RAG) pipeline realistic, regulatory-style source material to search over. It reflects commonly known, general principles of mRNA product handling and dosing. Do not present it, or any report your pipeline generates from it, as real clinical or regulatory guidance.\nLoad this document's text into your chunking and embedding pipeline exactly as you would any other source document. Its four sections are designed to give your retriever a variety of realistic query",
+        "metadata": {
+          "section_name": "Document Header",
+          "chunk_index": 0,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "token_count": 200,
+          "chunk_id": "mrna_safety_guidelines.txt:0:5adabdda1e8ed6c9",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_version": "minilm256-v2"
+        },
+        "distance": 0.5408995747566223
+      }
+    ]
+  },
+  {
+    "section": "Section 2:",
+    "question": "What dosing guidance applies to each age band?",
+    "latency_seconds": 0.025445100000069942,
+    "results": [
+      {
+        "text": ", while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms. Doses above 100 micrograms are considered high-reactogenicity doses and require secondary clinician review before administration.\n2.2 Age-Banded Reference Doses\n●\tAges 6 months to 4 years: lowest available dose tier; administration requires pediatric-formulated product and is not interchangeable with adult vials.\n●\tAges 5 to 11 years: intermediate pediatric dose tier, generally half the standard adult dose.\n●\tAges 12 to 64 years: standard adult dosing range as listed in Section 2.1.\n●\tAges 65 and older: standard adult dosing range applies; however, patients in this age band with two or more relevant pre-existing conditions should be flagged for secondary clinician review regardless of dose, due to elevated reactogenicity risk observed in this population.\n2.3 Dose Adjustment for Elevated Biomarker Levels\nPatients presenting with an inflammatory biomarker level meaningfully above the",
+        "metadata": {
+          "section_name": "Section 2:",
+          "chunk_id": "mrna_safety_guidelines.txt:4:6b75d8edc349814b",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_index": 4,
+          "chunk_version": "minilm256-v2",
+          "token_count": 200,
+          "embedding_model": "all-MiniLM-L6-v2"
+        },
+        "distance": 0.43319171667099
+      },
+      {
+        "text": "be documented and reviewed before the affected batch is approved for patient use. Deviations lasting longer than 1 hour require the batch to be quarantined pending quality review.\n1.4 Visual Inspection Prior to Use\nPrior to administration, vials must be visually inspected for particulate matter or discoloration. Product exhibiting visible particulates, cloudiness inconsistent with the expected formulation appearance, or any container damage must not be administered and should be reported through the standard product-quality complaint process.\nSection 2: Dosing Guidance by Age Band\n2.1 General Dosing Principles\nDose selection for mRNA therapeutic products is generally determined by age, body weight where applicable, and the specific clinical indication. As a general reference range across mRNA vaccine platforms, primary-series doses commonly fall between 25 and 100 micrograms, while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms. Doses above 100 micrograms are considered high-reactogenicity doses and require secondary",
+        "metadata": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_index": 3,
+          "chunk_id": "mrna_safety_guidelines.txt:3:b015dc36d2bbb48b",
+          "chunk_version": "minilm256-v2",
+          "token_count": 200,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "section_name": "Section 1:"
+        },
+        "distance": 0.5477520823478699
+      },
+      {
+        "text": "regardless of dose, due to elevated reactogenicity risk observed in this population.\n2.3 Dose Adjustment for Elevated Biomarker Levels\nPatients presenting with an inflammatory biomarker level meaningfully above the normal reference range at the time of screening should have dosing deferred until the biomarker returns to a normal range, or should receive the lowest clinically appropriate dose tier with enhanced post-administration monitoring, at the administering clinician's discretion.\nSection 3: Contraindications and Warnings\n3.1 Absolute Contraindications\n●\tKnown severe allergic reaction (e.g., anaphylaxis) to a prior dose of the same product or to any component of the formulation, including the lipid nanoparticle excipients.\n●\tActive, unresolved severe adverse reaction from a previous dose that has not been cleared by an allergist or treating physician.\n3.2 Precautions Requiring Secondary Review\n●\tThree or more relevant pre-existing conditions at time",
+        "metadata": {
+          "chunk_version": "minilm256-v2",
+          "chunk_index": 5,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "token_count": 200,
+          "chunk_id": "mrna_safety_guidelines.txt:5:671276f296e51d3a",
+          "section_name": "Section 2:",
+          "source_filename": "mrna_safety_guidelines.txt"
+        },
+        "distance": 0.579902708530426
+      }
+    ]
+  },
+  {
+    "section": "Section 3:",
+    "question": "Which patient conditions require secondary clinical review?",
+    "latency_seconds": 0.02646719999756897,
+    "results": [
+      {
+        "text": ", or fatigue lasting more than 48 hours should be documented and reported.\nSection 4: Adverse Event Documentation\n4.1 Reporting Thresholds\nAny adverse event classified as moderate or severe must be documented within 24 hours of occurrence, including onset time, duration, severity, and any treatment administered. Mild, self-limiting reactions consistent with expected reactogenicity do not require individual reporting but should be captured in aggregate monitoring where available.\n4.2 Escalation Criteria\nAn adverse event should be escalated to clinical safety review if it involves hospitalization, is life-threatening, results in persistent disability, or is otherwise considered medically significant by the administering clinician.\nEnd of Document.",
+        "metadata": {
+          "section_name": "Section 3:",
+          "chunk_index": 7,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_version": "minilm256-v2",
+          "token_count": 133,
+          "chunk_id": "mrna_safety_guidelines.txt:7:07eb522972d30b0c"
+        },
+        "distance": 0.5945913791656494
+      },
+      {
+        "text": "olved severe adverse reaction from a previous dose that has not been cleared by an allergist or treating physician.\n3.2 Precautions Requiring Secondary Review\n●\tThree or more relevant pre-existing conditions at time of screening.\n●\tPrior history of a moderate reaction to an mRNA-based product, even if the reaction has since resolved.\n●\tCandidate dose exceeding 100 micrograms combined with an elevated biomarker level.\n●\tAge under 5 years combined with any pre-existing condition.\n3.3 Standard Warnings\nPatients should be monitored for at least 15 minutes following administration, or 30 minutes for patients with a documented history of any allergic reaction. Localized injection-site reactions (soreness, redness, mild swelling) are common and do not by themselves require secondary review. Systemic reactions such as fever, chills, or fatigue lasting more than 48 hours should be documented and reported.\nSection 4: Adverse Event Documentation\n4.1 Reporting Thresholds\nAny adverse event classified as moderate or severe must be documented within 24 hours",
+        "metadata": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_index": 6,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "token_count": 200,
+          "chunk_id": "mrna_safety_guidelines.txt:6:35a3957741a1f4d8",
+          "section_name": "Section 3:",
+          "chunk_version": "minilm256-v2"
+        },
+        "distance": 0.6652558445930481
+      },
+      {
+        "text": ", while booster or lower-reactogenicity formulations are frequently dosed between 25 and 50 micrograms. Doses above 100 micrograms are considered high-reactogenicity doses and require secondary clinician review before administration.\n2.2 Age-Banded Reference Doses\n●\tAges 6 months to 4 years: lowest available dose tier; administration requires pediatric-formulated product and is not interchangeable with adult vials.\n●\tAges 5 to 11 years: intermediate pediatric dose tier, generally half the standard adult dose.\n●\tAges 12 to 64 years: standard adult dosing range as listed in Section 2.1.\n●\tAges 65 and older: standard adult dosing range applies; however, patients in this age band with two or more relevant pre-existing conditions should be flagged for secondary clinician review regardless of dose, due to elevated reactogenicity risk observed in this population.\n2.3 Dose Adjustment for Elevated Biomarker Levels\nPatients presenting with an inflammatory biomarker level meaningfully above the",
+        "metadata": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "chunk_version": "minilm256-v2",
+          "chunk_index": 4,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_id": "mrna_safety_guidelines.txt:4:6b75d8edc349814b",
+          "section_name": "Section 2:",
+          "token_count": 200
+        },
+        "distance": 0.713065505027771
+      }
+    ]
+  },
+  {
+    "section": "Section 3:",
+    "question": "What adverse events must be documented or escalated?",
+    "latency_seconds": 0.023857399999542395,
+    "results": [
+      {
+        "text": ", or fatigue lasting more than 48 hours should be documented and reported.\nSection 4: Adverse Event Documentation\n4.1 Reporting Thresholds\nAny adverse event classified as moderate or severe must be documented within 24 hours of occurrence, including onset time, duration, severity, and any treatment administered. Mild, self-limiting reactions consistent with expected reactogenicity do not require individual reporting but should be captured in aggregate monitoring where available.\n4.2 Escalation Criteria\nAn adverse event should be escalated to clinical safety review if it involves hospitalization, is life-threatening, results in persistent disability, or is otherwise considered medically significant by the administering clinician.\nEnd of Document.",
+        "metadata": {
+          "chunk_id": "mrna_safety_guidelines.txt:7:07eb522972d30b0c",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_version": "minilm256-v2",
+          "token_count": 133,
+          "chunk_index": 7,
+          "embedding_model": "all-MiniLM-L6-v2",
+          "section_name": "Section 3:"
+        },
+        "distance": 0.45366746187210083
+      },
+      {
+        "text": "olved severe adverse reaction from a previous dose that has not been cleared by an allergist or treating physician.\n3.2 Precautions Requiring Secondary Review\n●\tThree or more relevant pre-existing conditions at time of screening.\n●\tPrior history of a moderate reaction to an mRNA-based product, even if the reaction has since resolved.\n●\tCandidate dose exceeding 100 micrograms combined with an elevated biomarker level.\n●\tAge under 5 years combined with any pre-existing condition.\n3.3 Standard Warnings\nPatients should be monitored for at least 15 minutes following administration, or 30 minutes for patients with a documented history of any allergic reaction. Localized injection-site reactions (soreness, redness, mild swelling) are common and do not by themselves require secondary review. Systemic reactions such as fever, chills, or fatigue lasting more than 48 hours should be documented and reported.\nSection 4: Adverse Event Documentation\n4.1 Reporting Thresholds\nAny adverse event classified as moderate or severe must be documented within 24 hours",
+        "metadata": {
+          "chunk_id": "mrna_safety_guidelines.txt:6:35a3957741a1f4d8",
+          "chunk_version": "minilm256-v2",
+          "embedding_model": "all-MiniLM-L6-v2",
+          "token_count": 200,
+          "section_name": "Section 3:",
+          "source_filename": "mrna_safety_guidelines.txt",
+          "chunk_index": 6
+        },
+        "distance": 0.6038386225700378
+      },
+      {
+        "text": "regardless of dose, due to elevated reactogenicity risk observed in this population.\n2.3 Dose Adjustment for Elevated Biomarker Levels\nPatients presenting with an inflammatory biomarker level meaningfully above the normal reference range at the time of screening should have dosing deferred until the biomarker returns to a normal range, or should receive the lowest clinically appropriate dose tier with enhanced post-administration monitoring, at the administering clinician's discretion.\nSection 3: Contraindications and Warnings\n3.1 Absolute Contraindications\n●\tKnown severe allergic reaction (e.g., anaphylaxis) to a prior dose of the same product or to any component of the formulation, including the lipid nanoparticle excipients.\n●\tActive, unresolved severe adverse reaction from a previous dose that has not been cleared by an allergist or treating physician.\n3.2 Precautions Requiring Secondary Review\n●\tThree or more relevant pre-existing conditions at time",
+        "metadata": {
+          "section_name": "Section 2:",
+          "chunk_index": 5,
+          "chunk_id": "mrna_safety_guidelines.txt:5:671276f296e51d3a",
+          "chunk_version": "minilm256-v2",
+          "token_count": 200,
+          "source_filename": "mrna_safety_guidelines.txt",
+          "embedding_model": "all-MiniLM-L6-v2"
+        },
+        "distance": 0.6530786156654358
+      }
+    ]
+  }
+]

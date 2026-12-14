@@ -1,0 +1,111 @@
+{
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified_by": "Reaction_Score",
+    "training_records": 400,
+    "testing_records": 100
+  },
+  "models": {
+    "Logistic Regression": {
+      "metrics": {
+        "accuracy": 0.71,
+        "precision": 0.7083333333333334,
+        "recall": 0.6938775510204082,
+        "f1_score": 0.7010309278350515
+      },
+      "classification_report": {
+        "Low reaction risk (0)": {
+          "precision": 0.7115384615384616,
+          "recall": 0.7254901960784313,
+          "f1-score": 0.7184466019417476,
+          "support": 51.0
+        },
+        "High reaction risk (1)": {
+          "precision": 0.7083333333333334,
+          "recall": 0.6938775510204082,
+          "f1-score": 0.7010309278350515,
+          "support": 49.0
+        },
+        "accuracy": 0.71,
+        "macro avg": {
+          "precision": 0.7099358974358975,
+          "recall": 0.7096838735494198,
+          "f1-score": 0.7097387648883995,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7099679487179488,
+          "recall": 0.71,
+          "f1-score": 0.7099129216294665,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          14
+        ],
+        [
+          15,
+          34
+        ]
+      ]
+    },
+    "Random Forest": {
+      "metrics": {
+        "accuracy": 0.69,
+        "precision": 0.6875,
+        "recall": 0.673469387755102,
+        "f1_score": 0.6804123711340206
+      },
+      "classification_report": {
+        "Low reaction risk (0)": {
+          "precision": 0.6923076923076923,
+          "recall": 0.7058823529411765,
+          "f1-score": 0.6990291262135923,
+          "support": 51.0
+        },
+        "High reaction risk (1)": {
+          "precision": 0.6875,
+          "recall": 0.673469387755102,
+          "f1-score": 0.6804123711340206,
+          "support": 49.0
+        },
+        "accuracy": 0.69,
+        "macro avg": {
+          "precision": 0.6899038461538461,
+          "recall": 0.6896758703481393,
+          "f1-score": 0.6897207486738064,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.6899519230769231,
+          "recall": 0.69,
+          "f1-score": 0.6899069162246022,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          36,
+          15
+        ],
+        [
+          16,
+          33
+        ]
+      ]
+    }
+  },
+  "selected_model": "Logistic Regression",
+  "selected_model_metrics": {
+    "accuracy": 0.71,
+    "precision": 0.7083333333333334,
+    "recall": 0.6938775510204082,
+    "f1_score": 0.7010309278350515
+  },
+  "tie_break_rule": "If test-set F1-scores tie, select Logistic Regression as the simpler model.",
+  "comparison_explanation": "Logistic Regression achieved a test F1-score of 0.701, while Random Forest achieved 0.680. Logistic Regression was selected because it achieved the higher test F1-score. The selected model had accuracy 0.710, precision 0.708, and recall 0.694 on the held-out test set. These results describe this educational dataset and are not evidence for clinical or patient-care decisions.",
+  "saved_model_path": "C:\\Project 2\\outputs\\risk_model.joblib"
+}

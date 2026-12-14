@@ -26,3 +26,5 @@ Thumbs.db
 
 # Temporary handoff folders
 *_handoff*/
+
+data/patient_records (1).csv

@@ -1,0 +1,8 @@
+                        precision    recall  f1-score   support
+
+ Low reaction risk (0)       0.69      0.71      0.70        51
+High reaction risk (1)       0.69      0.67      0.68        49
+
+              accuracy                           0.69       100
+             macro avg       0.69      0.69      0.69       100
+          weighted avg       0.69      0.69      0.69       100
