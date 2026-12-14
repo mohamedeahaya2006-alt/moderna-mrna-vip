@@ -1,0 +1,28 @@
+﻿.env
+.env.*
+!.env.example
+
+.venv/
+.venv312/
+venv/
+
+**/__pycache__/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Temporary packages and handoff files
+dist/
+*.zip
+*_handoff/
+
+# Windows and editor files
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Keep outputs and the persisted ChromaDB index
+
+# Temporary handoff folders
+*_handoff*/
